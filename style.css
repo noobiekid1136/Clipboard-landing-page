@@ -1,0 +1,349 @@
+@import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+.bai-jamjuree-regular {
+  font-family: "Bai Jamjuree", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+  font-family: "Bai Jamjuree", sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  background-image: url(images/bg-header-desktop.png);
+  background-position: center;
+  background-size: cover;
+}
+
+.container1 {
+  display: flex;
+  height: 30%;
+  width: 90%;
+  max-width: 600px;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  top: 5rem;
+}
+h3 {
+  margin-top: 2rem;
+  font-weight: 550;
+  font-family: "Bai Jamjuree", sans-serif;
+  font-size: 2rem;
+}
+#para1 {
+  margin: 0 1.5rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  word-spacing: 0.1rem;
+  color: hsl(201, 11%, 66%);
+  margin-top: 1.2rem;
+  font-family: "Bai Jamjuree", sans-serif;
+  font-weight: 400;
+  text-align: center;
+}
+.downloadButtons {
+  margin-top: 2rem;
+  gap: 1rem;
+}
+#btn1 {
+  font-family: "Bai Jamjuree", sans-serif;
+  background-color: #26baa4;
+  border-radius: 2rem;
+  border: 0.1rem #39796f solid;
+  height: 2.5rem;
+  width: 10rem;
+  color: rgb(234, 224, 224);
+  font-weight: 450;
+  margin-right: 0.6rem;
+  cursor: pointer;
+}
+#btn2 {
+  font-family: "Bai Jamjuree", sans-serif;
+  background-color: #6173ff;
+  border-radius: 2rem;
+  border: 0.1rem #243191 solid;
+  height: 2.5rem;
+  width: 10rem;
+  color: rgb(234, 224, 224);
+  font-weight: 450;
+  cursor: pointer;
+}
+h4 {
+  margin-top: 8rem;
+  font-weight: 550;
+  font-family: "Bai Jamjuree", sans-serif;
+  font-size: 1.7rem;
+}
+#para2 {
+  margin: 0 1.5rem;
+  font-size: 1rem;
+  line-height: 1.4rem;
+  word-spacing: 0.1rem;
+  color: hsl(201, 11%, 66%);
+  margin-top: 1.2rem;
+  font-family: "Bai Jamjuree", sans-serif;
+  font-weight: 400;
+  text-align: center;
+}
+.container2 {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.left2 {
+  position: absolute;
+  top: 50rem;
+  left: -2rem;
+}
+.right2 {
+  position: absolute;
+  top: 50rem;
+  padding: 5rem 0 0 4rem;
+  text-align: left;
+}
+.right2 h5 {
+  font-weight: 550;
+  font-family: "Bai Jamjuree", sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.right2 p {
+  font-weight: 400;
+  font-family: "Bai Jamjuree", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: hsl(201, 11%, 66%);
+}
+.container2-right {
+  margin-bottom: 4rem;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.container3 {
+  position: absolute;
+  text-align: center;
+  top: 85rem;
+  width: 90%;
+  max-width: 800px;
+}
+.container3 h4 {
+  margin-bottom: 1.2rem;
+  font-weight: 550;
+  font-family: "Bai Jamjuree", sans-serif;
+  font-size: 1.7rem;
+}
+.container3 p {
+  line-height: 1.5rem;
+  font-weight: 400;
+  margin: 0 5rem 3rem 5rem;
+  font-size: 1rem;
+  color: hsl(201, 11%, 66%);
+}
+.underimage h4 {
+  margin-top: 1.2rem;
+  margin-bottom: 0.8rem;
+  font-size: 2rem;
+}
+.underimage p {
+  margin: 0rem 14rem 0 14rem;
+  font-size: 0.93rem;
+}
+.container4 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: absolute;
+  text-align: center;
+  top: 145rem;
+  width: 100%;
+  max-width: 1200px;
+}
+.box {
+  margin: 0 5rem;
+}
+.box h5 {
+  margin: 2rem 0 1.5rem 0;
+  font-size: 1.3rem;
+}
+.box p {
+  line-height: 1.8rem;
+  font-size: 0.9rem;
+  color: hsl(201, 11%, 66%);
+}
+.container5 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: absolute;
+  text-align: center;
+  top: 167rem;
+  width: 100%;
+  max-width: 1150px;
+}
+.company-logo {
+  margin: 0 4rem;
+  transform: scale(1.2);
+}
+.container6 {
+  display: flex;
+  height: 30%;
+  width: 90%;
+  max-width: 700px;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  top: 178rem;
+}
+footer {
+  background: hsl(0, 0%, 89%);
+  display: flex;
+  padding: 0 10rem;
+  justify-content: space-evenly;
+  height: 8rem;
+  width: 100%;
+  flex-direction: row;
+  align-items: center;
+  position: absolute;
+  top: 200rem;
+}
+footer .logo1 {
+  position: absolute;
+  left: 20rem;
+  height: 3rem;
+  width: 3rem;
+  cursor: pointer;
+}
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+a {
+  text-decoration: none;
+  color: #555;
+}
+.social-links{
+  display: flex;
+  flex-direction: row;
+  gap: 1.4rem;
+}
+
+@media (max-width: 768px) {
+  /* Adjusting main containers for mobile */
+  .container1,
+  .container2,
+  .container3,
+  .container4,
+  .container5,
+  .container6 {
+    position: static; /* Reset absolute positioning */
+    width: 90%;
+    height: auto;
+    margin-bottom: 5rem;
+    text-align: center;
+  }
+
+  /* Stack download buttons vertically */
+  .downloadButtons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  #btn1, #btn2 {
+    width: 100%;
+    margin: 0;
+    padding: 0 0.5rem;
+  }
+
+  h3, h4 {
+    font-size: 1.5rem; /* Adjust heading sizes */
+  }
+
+  p {
+    font-size: 1rem;
+    margin: 1rem 0;
+  }
+}
+@media (max-width: 768px) {
+  /* ... (add the general styles from above here) ... */
+
+  /* Container 2: Computer and features */
+  .container2 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left2, .right2 {
+    position: static;
+    padding: 0;
+    text-align: center;
+  }
+
+  .container2-right {
+    margin-bottom: 2rem;
+  }
+  
+  /* Container 3: Devices image */
+  .container3 img {
+    width: 100%;
+  }
+
+  .underimage p {
+    margin: 0;
+  }
+
+  /* Container 4: Features boxes */
+  .container4 {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .box {
+    margin: 0;
+  }
+
+  /* Container 5: Company logos */
+  .container5 {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  /* Footer adjustments */
+  footer {
+    position: static;
+    flex-direction: column;
+    height: auto;
+    padding: 2rem 0;
+  }
+
+  footer .logo1 {
+    position: static;
+    margin-bottom: 2rem;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .social-links {
+    margin-top: 2rem;
+  }
+}
